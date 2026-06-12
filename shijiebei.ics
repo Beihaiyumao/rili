@@ -1,0 +1,2766 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//World Cup Calendar//Auto Results//ZH
+METHOD:PUBLISH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:2026 世界杯
+X-WR-CALDESC:2026 FIFA 世界杯赛程与赛果
+X-PUBLISHED-TTL:PT1H
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+BEGIN:VEVENT
+UID:fifa-2026-760415@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260611T190000Z
+DTEND:20260611T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:墨西哥 - 南非
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760414@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260612T020000Z
+DTEND:20260612T034500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:韩国 - 捷克
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760416@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260612T190000Z
+DTEND:20260612T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:加拿大 - 波黑
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760417@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260613T010000Z
+DTEND:20260613T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:美国 - 巴拉圭
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760420@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260613T190000Z
+DTEND:20260613T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:卡塔尔 - 瑞士
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760419@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260613T220000Z
+DTEND:20260613T234500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:巴西 - 摩洛哥
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760418@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260614T010000Z
+DTEND:20260614T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:海地 - 苏格兰
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760421@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260614T040000Z
+DTEND:20260614T054500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:澳大利亚 - 土耳其
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760422@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260614T170000Z
+DTEND:20260614T184500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:德国 - 库拉索
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760425@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260614T200000Z
+DTEND:20260614T214500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:荷兰 - 日本
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760423@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260614T230000Z
+DTEND:20260615T004500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:科特迪瓦 - 厄瓜多尔
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760424@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260615T020000Z
+DTEND:20260615T034500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:瑞典 - 突尼斯
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760428@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260615T160000Z
+DTEND:20260615T174500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:西班牙 - 佛得角
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760426@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260615T190000Z
+DTEND:20260615T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:比利时 - 埃及
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760429@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260615T220000Z
+DTEND:20260615T234500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:沙特阿拉伯 - 乌拉圭
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760427@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260616T010000Z
+DTEND:20260616T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:伊朗 - 新西兰
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760432@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260616T190000Z
+DTEND:20260616T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:法国 - 塞内加尔
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760430@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260616T220000Z
+DTEND:20260616T234500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:伊拉克 - 挪威
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760433@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260617T010000Z
+DTEND:20260617T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:阿根廷 - 阿尔及利亚
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760431@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260617T040000Z
+DTEND:20260617T054500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:奥地利 - 约旦
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760435@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260617T170000Z
+DTEND:20260617T184500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:葡萄牙 - 刚果（金）
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760437@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260617T200000Z
+DTEND:20260617T214500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:英格兰 - 克罗地亚
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760434@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260617T230000Z
+DTEND:20260618T004500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:加纳 - 巴拿马
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760436@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260618T020000Z
+DTEND:20260618T034500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:乌兹别克斯坦 - 哥伦比亚
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760438@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260618T160000Z
+DTEND:20260618T174500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:捷克 - 南非
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760439@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260618T190000Z
+DTEND:20260618T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:瑞士 - 波黑
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760440@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260618T220000Z
+DTEND:20260618T234500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:加拿大 - 卡塔尔
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760441@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260619T010000Z
+DTEND:20260619T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:墨西哥 - 韩国
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760442@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260619T190000Z
+DTEND:20260619T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:美国 - 澳大利亚
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760445@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260619T220000Z
+DTEND:20260619T234500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:苏格兰 - 摩洛哥
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760444@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260620T003000Z
+DTEND:20260620T021500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:巴西 - 海地
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760443@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260620T030000Z
+DTEND:20260620T044500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:土耳其 - 巴拉圭
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760447@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260620T170000Z
+DTEND:20260620T184500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:荷兰 - 瑞典
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760448@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260620T200000Z
+DTEND:20260620T214500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:德国 - 科特迪瓦
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760446@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260621T000000Z
+DTEND:20260621T014500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:厄瓜多尔 - 库拉索
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760449@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260621T040000Z
+DTEND:20260621T054500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:突尼斯 - 日本
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760453@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260621T160000Z
+DTEND:20260621T174500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:西班牙 - 沙特阿拉伯
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760451@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260621T190000Z
+DTEND:20260621T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:比利时 - 伊朗
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760450@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260621T220000Z
+DTEND:20260621T234500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:乌拉圭 - 佛得角
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760452@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260622T010000Z
+DTEND:20260622T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:新西兰 - 埃及
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760456@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260622T170000Z
+DTEND:20260622T184500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:阿根廷 - 奥地利
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760457@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260622T210000Z
+DTEND:20260622T224500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:法国 - 伊拉克
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760454@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260623T000000Z
+DTEND:20260623T014500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:挪威 - 塞内加尔
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760455@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260623T030000Z
+DTEND:20260623T044500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:约旦 - 阿尔及利亚
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760461@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260623T170000Z
+DTEND:20260623T184500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:葡萄牙 - 乌兹别克斯坦
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760458@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260623T200000Z
+DTEND:20260623T214500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:英格兰 - 加纳
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760460@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260623T230000Z
+DTEND:20260624T004500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:巴拿马 - 克罗地亚
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760459@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260624T020000Z
+DTEND:20260624T034500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:哥伦比亚 - 刚果（金）
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760462@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260624T190000Z
+DTEND:20260624T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:波黑 - 卡塔尔
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760463@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260624T190000Z
+DTEND:20260624T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:瑞士 - 加拿大
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760464@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260624T220000Z
+DTEND:20260624T234500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:摩洛哥 - 海地
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760465@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260624T220000Z
+DTEND:20260624T234500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:苏格兰 - 巴西
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760467@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260625T010000Z
+DTEND:20260625T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:捷克 - 墨西哥
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760466@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260625T010000Z
+DTEND:20260625T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:南非 - 韩国
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760473@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260625T200000Z
+DTEND:20260625T214500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:库拉索 - 科特迪瓦
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760468@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260625T200000Z
+DTEND:20260625T214500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:厄瓜多尔 - 德国
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760471@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260625T230000Z
+DTEND:20260626T004500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:日本 - 瑞典
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760472@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260625T230000Z
+DTEND:20260626T004500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:突尼斯 - 荷兰
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760469@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260626T020000Z
+DTEND:20260626T034500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:巴拉圭 - 澳大利亚
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760470@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260626T020000Z
+DTEND:20260626T034500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:土耳其 - 美国
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760475@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260626T190000Z
+DTEND:20260626T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:挪威 - 法国
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760474@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260626T190000Z
+DTEND:20260626T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:塞内加尔 - 伊拉克
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760478@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260627T000000Z
+DTEND:20260627T014500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:佛得角 - 沙特阿拉伯
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760479@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260627T000000Z
+DTEND:20260627T014500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:乌拉圭 - 西班牙
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760476@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260627T030000Z
+DTEND:20260627T044500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:埃及 - 伊朗
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760477@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260627T030000Z
+DTEND:20260627T044500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:新西兰 - 比利时
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760480@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260627T210000Z
+DTEND:20260627T224500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:克罗地亚 - 加纳
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760485@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260627T210000Z
+DTEND:20260627T224500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:巴拿马 - 英格兰
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760481@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260627T233000Z
+DTEND:20260628T011500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:哥伦比亚 - 葡萄牙
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760482@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260627T233000Z
+DTEND:20260628T011500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:刚果（金） - 乌兹别克斯坦
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760484@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260628T020000Z
+DTEND:20260628T034500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:阿尔及利亚 - 奥地利
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760483@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260628T020000Z
+DTEND:20260628T034500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:约旦 - 阿根廷
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760486@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260628T190000Z
+DTEND:20260628T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:A组第2 - B组第2
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760487@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260629T170000Z
+DTEND:20260629T184500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:C组第1 - F组第2
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760489@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260629T203000Z
+DTEND:20260629T221500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:E组第1 - 小组第三
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760488@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260630T010000Z
+DTEND:20260630T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:F组第1 - C组第2
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760490@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260630T170000Z
+DTEND:20260630T184500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:E组第2 - I组第2
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760492@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260630T210000Z
+DTEND:20260630T224500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:I组第1 - 小组第三
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760491@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260701T010000Z
+DTEND:20260701T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:A组第1 - 小组第三
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760495@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260701T160000Z
+DTEND:20260701T174500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:L组第1 - 小组第三
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760493@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260701T200000Z
+DTEND:20260701T214500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:G组第1 - 小组第三
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760494@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260702T000000Z
+DTEND:20260702T014500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:D组第1 - 小组第三
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760497@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260702T190000Z
+DTEND:20260702T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:H组第1 - J组第2
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760496@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260702T230000Z
+DTEND:20260703T004500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:K组第2 - L组第2
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760498@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260703T030000Z
+DTEND:20260703T044500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:B组第1 - 小组第三
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760499@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260703T180000Z
+DTEND:20260703T194500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:D组第2 - G组第2
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760500@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260703T220000Z
+DTEND:20260703T234500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:J组第1 - H组第2
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760501@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260704T013000Z
+DTEND:20260704T031500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:K组第1 - 小组第三
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760502@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260704T170000Z
+DTEND:20260704T184500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:32强赛胜者 - 32强赛胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760503@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260704T210000Z
+DTEND:20260704T224500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:32强赛胜者 - 32强赛胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760504@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260705T200000Z
+DTEND:20260705T214500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:32强赛胜者 - 32强赛胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760505@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260706T000000Z
+DTEND:20260706T014500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:32强赛胜者 - 32强赛胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760506@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260706T190000Z
+DTEND:20260706T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:32强赛胜者 - 32强赛胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760507@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260707T000000Z
+DTEND:20260707T014500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:32强赛胜者 - 32强赛胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760509@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260707T160000Z
+DTEND:20260707T174500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:32强赛胜者 - 32强赛胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760508@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260707T200000Z
+DTEND:20260707T214500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:32强赛胜者 - 32强赛胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760510@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260709T200000Z
+DTEND:20260709T214500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:16强赛1胜者 - 16强赛2胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760511@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260710T190000Z
+DTEND:20260710T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:16强赛5胜者 - 16强赛6胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760512@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260711T210000Z
+DTEND:20260711T224500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:16强赛3胜者 - 16强赛4胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760513@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260712T010000Z
+DTEND:20260712T024500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:16强赛7胜者 - 16强赛8胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760514@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260714T190000Z
+DTEND:20260714T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:四分之一决赛1胜者 - 四分之一决赛2胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760515@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260715T190000Z
+DTEND:20260715T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:四分之一决赛3胜者 - 四分之一决赛4胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760516@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260718T210000Z
+DTEND:20260718T224500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:半决赛1负者 - 半决赛2负者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-760517@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART:20260719T190000Z
+DTEND:20260719T204500Z
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:半决赛1胜者 - 半决赛2胜者
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-stage-20260628@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:世界杯三十二强赛
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-stage-20260704@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:世界杯十六强赛
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-stage-20260709@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART;VALUE=DATE:20260709
+DTEND;VALUE=DATE:20260710
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:世界杯四分之一决赛
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-stage-20260714@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART;VALUE=DATE:20260714
+DTEND;VALUE=DATE:20260715
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:世界杯半决赛
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-stage-20260718@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART;VALUE=DATE:20260718
+DTEND;VALUE=DATE:20260719
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:世界杯季军赛
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+BEGIN:VEVENT
+UID:fifa-2026-stage-20260719@worldcup-calendar
+DTSTAMP:20260607T070408Z
+CREATED:20260607T070408Z
+LAST-MODIFIED:20260607T070408Z
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+SEQUENCE:0
+TRANSP:OPAQUE
+STATUS:CONFIRMED
+CLASS:PUBLIC
+SUMMARY:世界杯决赛
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+X-MICROSOFT-CDO-ALLDAYEVENT:TRUE
+BEGIN:VALARM
+TRIGGER:-PT30M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+BEGIN:VALARM
+TRIGGER:-PT10M
+ACTION:DISPLAY
+DESCRIPTION:更多精彩内容欢迎关注爱侃科技 https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VALARM
+URL:https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=Mzg5NDY5MDM0OQ==
+END:VEVENT
+END:VCALENDAR
